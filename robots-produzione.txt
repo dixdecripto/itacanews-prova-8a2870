@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://itacanews.com/sitemap.xml
+Sitemap: https://itacanews.com/news-sitemap.xml
